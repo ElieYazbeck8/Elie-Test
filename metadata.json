@@ -1,0 +1,8 @@
+{
+  "name": "SoleReserve - Limited Edition Footwear",
+  "description": "A premium e-commerce experience for high-end, limited edition sneakers featuring AI-powered shopping assistance and real-time price trend visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
